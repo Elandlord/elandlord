@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good night! 📚
+# Good night! ✨
 
-🎉 **Enjoying the weekend** · Saturday, November 28 · ⏰ 22:00 CET
+🎉 **Enjoying the weekend** · Sunday, November 29 · ⏰ 03:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -29,6 +29,19 @@ safe, an empty square opens its neighbours, and a mine ends the day for everybod
 
 <details>
 <summary>Earlier days</summary>
+
+**2026-11-28** · unfinished · 2 digs
+
+```
+⬜⬜⬜💥⬜⬜⬜⬜
+💣⬜⬜💣⬜💣⬜💣
+⬜💣2️⃣1️⃣2️⃣1️⃣2️⃣1️⃣
+💣⬜1️⃣⬛⬛⬛⬛⬛
+⬜⬜1️⃣1️⃣⬛⬛⬛⬛
+💣⬜💣1️⃣⬛⬛⬛⬛
+1️⃣2️⃣1️⃣1️⃣⬛⬛1️⃣1️⃣
+⬛⬛⬛⬛⬛⬛1️⃣💣
+```
 
 **2026-11-27** · unfinished · 5 digs
 
@@ -108,19 +121,6 @@ safe, an empty square opens its neighbours, and a mine ends the day for everybod
 ⬛⬛⬛⬛⬛⬛1️⃣⬜
 ```
 
-**2026-11-21** · unfinished · 5 digs
-
-```
-⬜💣⬜⬜⬜⬜⬜⬜
-1️⃣1️⃣2️⃣💣⬜💣⬜💣
-⬛⬛2️⃣⬜⬜⬜⬜⬜
-⬛⬛2️⃣💣2️⃣⬜1️⃣⬜
-⬛⬛2️⃣💣⬜⬜⬜💣
-2️⃣2️⃣2️⃣⬜⬜⬜1️⃣1️⃣
-💣💥⬜⬜⬜⬜1️⃣⬛
-⬜⬜⬜⬜⬜💣1️⃣⬛
-```
-
 </details>
 
 ---
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 9 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 26.083304176875 days |
+| 🎉 Christmas | in 25.874973134606 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
+> [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
 >
-> 🔥 343 points
+> 🔥 170 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 03:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
