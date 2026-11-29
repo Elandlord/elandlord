@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good afternoon! 🔥
+# Good evening! 🎨
 
-🎉 **Enjoying the weekend** · Sunday, November 29 · ⏰ 17:00 CET
+🎉 **Enjoying the weekend** · Sunday, November 29 · ⏰ 19:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 9 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 25.291636369039 days |
+| 🎉 Christmas | in 25.208303472975 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+> [Claude can directly insert backdoors in VLMs using weight-space programming](https://arxiv.org/abs/2611.27425)
 >
-> 🔥 320 points
+> 🔥 36 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 17:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
