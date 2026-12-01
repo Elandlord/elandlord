@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good morning! 🎸
+# Good morning! 🏃
 
-😴 **Still sleeping (or should be)** · Tuesday, December 1 · ⏰ 06:00 CET
+☕ **Getting ready for work** · Tuesday, December 1 · ⏰ 08:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 9 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 23.749954444803 days |
+| 🎉 Christmas | in 23.666630092373 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Initial Assessment of Anthropic&#039;s Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)
+> [Initial Assessment of Anthropic&#039;s Findings on Lattice Cryptography](https://cirg.org/statements/1/)
 >
-> 🔥 412 points
+> 🔥 507 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 06:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 08:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
