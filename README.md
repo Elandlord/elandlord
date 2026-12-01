@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good evening! 📚
+# Good night! 🎮
 
-🏠 **Done for the day** · Tuesday, December 1 · ⏰ 19:00 CET
+🏠 **Done for the day** · Tuesday, December 1 · ⏰ 22:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 9 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 23.20829586838 days |
+| 🎉 Christmas | in 23.083296791227 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Advent of Code 2026](https://adventofcode.com/2026)
+> [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
 >
-> 🔥 560 points
+> 🔥 336 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
