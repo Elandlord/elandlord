@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good evening! 🎸
+# Good night! 🌊
 
-🏠 **Done for the day** · Thursday, December 3 · ⏰ 19:00 CET
+🏠 **Done for the day** · Thursday, December 3 · ⏰ 22:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 9 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 21.208298199514 days |
+| 🎉 Christmas | in 21.083305868796 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
+> [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
 >
-> 🔥 524 points
+> 🔥 443 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
