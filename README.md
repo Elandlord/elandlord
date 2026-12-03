@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good afternoon! 🔥
+# Good afternoon! 📚
 
-🟢 **Working from Groningen** · Thursday, December 3 · ⏰ 13:00 CET
+🏠 **Done for the day** · Thursday, December 3 · ⏰ 17:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 9 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 21.458295196296 days |
+| 🎉 Christmas | in 21.291638317419 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
+> [Bayer&#039;s &#039;Feed a Bee&#039; campaign was used to fight bee protections](https://www.grilled.media/feed-a-bee/)
 >
-> 🔥 208 points
+> 🔥 124 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 13:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 17:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
