@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good night! 🎸
+# Good morning! 🌊
 
-😴 **Still sleeping (or should be)** · Friday, December 4 · ⏰ 03:00 CET
+😴 **Still sleeping (or should be)** · Friday, December 4 · ⏰ 06:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 9 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 20.874965523634 days |
+| 🎉 Christmas | in 20.749970412859 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)
+> [Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
 >
-> 🔥 377 points
+> 🔥 13 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 03:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 06:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
