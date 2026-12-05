@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good morning! ⚡
+# Good afternoon! 🎨
 
-🎉 **Enjoying the weekend** · Saturday, December 5 · ⏰ 10:00 CET
+🎉 **Enjoying the weekend** · Saturday, December 5 · ⏰ 13:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -143,24 +143,25 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 
 | | |
 |--------|-------|
-| 📁 Public repos | 50 (+1 this week) |
-| ⭐ Total stars | 10 (+1 this week) |
+| 📁 Public repos | 50 (+0 this week) |
+| ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 19.583295535648 days |
+| 🎉 Christmas | in 19.45829679794 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)
+> [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
 >
-> 🔥 529 points
+> 🔥 96 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 10:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 13:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
