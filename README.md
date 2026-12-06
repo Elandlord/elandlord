@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good evening! 🌊
+# Good night! ☕
 
-🎉 **Enjoying the weekend** · Sunday, December 6 · ⏰ 19:00 CET
+🎉 **Enjoying the weekend** · Sunday, December 6 · ⏰ 22:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 18.208304283218 days |
+| 🎉 Christmas | in 18.083297393113 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en)
+> [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
 >
-> 🔥 365 points
+> 🔥 616 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
