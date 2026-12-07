@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good afternoon! 📚
+# Good afternoon! 🏃
 
-🟢 **Working from Groningen** · Monday, December 7 · ⏰ 13:00 CET
+🏠 **Done for the day** · Monday, December 7 · ⏰ 17:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 17.458302311262 days |
+| 🎉 Christmas | in 17.291625104178 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
+> [Materia-UI: A Final Fantasy VII UI component library](https://www.materia-ui.com/)
 >
-> 🔥 301 points
+> 🔥 150 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 13:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 17:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
