@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good morning! ✨
+# Good afternoon! 📚
 
-🟢 **Working from Groningen** · Monday, December 7 · ⏰ 10:00 CET
+🟢 **Working from Groningen** · Monday, December 7 · ⏰ 13:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,7 +147,7 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 17.583303375278 days |
+| 🎉 Christmas | in 17.458302311262 days |
 
 ---
 
@@ -155,12 +155,13 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 
 > [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
 >
-> 🔥 170 points
+> 🔥 301 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 10:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 13:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
