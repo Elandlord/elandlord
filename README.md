@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good night! 🌊
+# Good morning! ☕
 
-😴 **Still sleeping (or should be)** · Monday, December 7 · ⏰ 03:00 CET
+😴 **Still sleeping (or should be)** · Monday, December 7 · ⏰ 06:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 17.874973063542 days |
+| 🎉 Christmas | in 17.749969094502 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+> [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;](https://chetaslua.github.io/pelican-ride/)
 >
-> 🔥 779 points
+> 🔥 88 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 03:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 06:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
