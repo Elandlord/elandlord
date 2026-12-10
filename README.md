@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good morning! 📚
+# Good afternoon! 🎮
 
-🟢 **Working from Groningen** · Thursday, December 10 · ⏰ 10:00 CET
+🟢 **Working from Groningen** · Thursday, December 10 · ⏰ 13:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 14.583296958449 days |
+| 🎉 Christmas | in 14.458297815046 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
+> [Cloudflare&#039;s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 >
-> 🔥 205 points
+> 🔥 239 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 10:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 13:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
