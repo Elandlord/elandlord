@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good night! ☕
+# Good morning! 🔥
 
-😴 **Still sleeping (or should be)** · Thursday, December 10 · ⏰ 03:00 CET
+😴 **Still sleeping (or should be)** · Thursday, December 10 · ⏰ 06:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 14.874958966887 days |
+| 🎉 Christmas | in 14.749971566435 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [The internet needs new locks. Don&#039;t let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
+> [Meta&#039;s Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
 >
-> 🔥 738 points
+> 🔥 71 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 03:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 06:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
