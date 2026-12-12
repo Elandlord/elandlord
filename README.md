@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good evening! 🔥
+# Good night! 🛠️
 
-🎉 **Enjoying the weekend** · Saturday, December 12 · ⏰ 19:00 CET
+🎉 **Enjoying the weekend** · Saturday, December 12 · ⏰ 22:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 12.208298300428 days |
+| 🎉 Christmas | in 12.083295660463 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
+> [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
 >
-> 🔥 361 points
+> 🔥 335 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
