@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good morning! 🛠️
+# Good morning! 🌟
 
-🎉 **Enjoying the weekend** · Sunday, December 13 · ⏰ 06:00 CET
+🎉 **Enjoying the weekend** · Sunday, December 13 · ⏰ 08:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 11.749960861493 days |
+| 🎉 Christmas | in 11.666628328102 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [I found re-used images in Alzheimer&#039;s papers](https://science.caseyhandmer.com/alzheimers/)
+> [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
 >
-> 🔥 395 points
+> 🔥 38 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 06:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 08:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
