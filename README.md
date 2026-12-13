@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good evening! ✨
+# Good night! 📚
 
-🎉 **Enjoying the weekend** · Sunday, December 13 · ⏰ 19:00 CET
+🎉 **Enjoying the weekend** · Sunday, December 13 · ⏰ 22:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 11.208298034387 days |
+| 🎉 Christmas | in 11.083288855475 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Apple&#039;s password reset is offline with error 503](https://iforgot.apple.com/)
+> [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
 >
-> 🔥 251 points
+> 🔥 76 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
