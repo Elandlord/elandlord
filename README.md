@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good evening! 🛠️
+# Good night! 🎸
 
-🏠 **Done for the day** · Tuesday, December 15 · ⏰ 19:00 CET
+🏠 **Done for the day** · Tuesday, December 15 · ⏰ 22:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,7 +147,7 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 9.2082969651505 days |
+| 🎉 Christmas | in 9.0832967221528 days |
 
 ---
 
@@ -155,12 +155,13 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 
 > [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
 >
-> 🔥 503 points
+> 🔥 1218 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
