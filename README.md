@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good night! 📚
+# Good morning! 🎮
 
-😴 **Still sleeping (or should be)** · Thursday, December 17 · ⏰ 03:00 CET
+😴 **Still sleeping (or should be)** · Thursday, December 17 · ⏰ 06:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 7.8749621707407 days |
+| 🎉 Christmas | in 7.7499629696991 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [The end of Anna&#039;s Archive](https://annas-archive.gl/)
+> [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
 >
-> 🔥 2322 points
+> 🔥 780 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 03:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 06:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
