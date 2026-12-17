@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good evening! 🌟
+# Good night! 🏃
 
-🏠 **Done for the day** · Thursday, December 17 · ⏰ 19:00 CET
+🏠 **Done for the day** · Thursday, December 17 · ⏰ 22:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 7.2082988246412 days |
+| 🎉 Christmas | in 7.0832968851968 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Bill C-22&#039;s passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+> [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
 >
-> 🔥 689 points
+> 🔥 433 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
