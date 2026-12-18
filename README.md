@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good morning! 🏃
+# Good morning! 🚀
 
-😴 **Still sleeping (or should be)** · Friday, December 18 · ⏰ 06:00 CET
+☕ **Getting ready for work** · Friday, December 18 · ⏰ 08:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 6.7499654973032 days |
+| 🎉 Christmas | in 6.6666325995139 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+> [The Hacker News community in your city](https://meet.hn)
 >
-> 🔥 1110 points
+> 🔥 129 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 06:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 08:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
