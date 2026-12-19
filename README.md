@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good night! 🌊
+# Good night! 🎸
 
-🏠 **Done for the day** · Friday, December 18 · ⏰ 22:00 CET
+🎉 **Enjoying the weekend** · Saturday, December 19 · ⏰ 03:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -29,6 +29,19 @@ safe, an empty square opens its neighbours, and a mine ends the day for everybod
 
 <details>
 <summary>Earlier days</summary>
+
+**2026-12-18** · unfinished · 4 digs
+
+```
+⬛⬛2️⃣💣⬜⬜⬜💥
+1️⃣1️⃣3️⃣💣⬜⬜💣⬜
+⬜💣⬜⬜⬜⬜⬜⬜
+⬜⬜⬜⬜⬜💣💣2️⃣
+⬜⬜⬜⬜⬜💣⬜💣
+⬜⬜⬜⬜⬜⬜⬜⬜
+⬜⬜⬜⬜⬜⬜💣⬜
+⬜⬜⬜⬜⬜⬜⬜1️⃣
+```
 
 **2026-12-17** · unfinished · 5 digs
 
@@ -108,19 +121,6 @@ safe, an empty square opens its neighbours, and a mine ends the day for everybod
 ⬜⬜⬜⬜⬜⬜1️⃣⬛
 ```
 
-**2026-12-11** · unfinished · 4 digs
-
-```
-⬜💣2️⃣⬛⬛⬛1️⃣⬜
-2️⃣💣3️⃣1️⃣⬛⬛2️⃣💣
-⬜⬜💣1️⃣⬛⬛2️⃣💣
-⬜💣2️⃣1️⃣⬛1️⃣2️⃣⬜
-⬜⬜2️⃣⬛⬛1️⃣💣⬜
-⬜💣2️⃣1️⃣1️⃣1️⃣2️⃣💥
-⬜⬜⬜💣1️⃣⬛1️⃣1️⃣
-⬜⬜⬜⬜1️⃣⬛⬛⬛
-```
-
 </details>
 
 ---
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 6.0832958635764 days |
+| 🎉 Christmas | in 5.8749570656134 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Anna&#039;s Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
+> [Three bugs in Anthropic&#039;s verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 >
-> 🔥 504 points
+> 🔥 236 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 03:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
