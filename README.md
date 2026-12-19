@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good evening! 🎮
+# Good night! 🚀
 
-🎉 **Enjoying the weekend** · Saturday, December 19 · ⏰ 19:00 CET
+🎉 **Enjoying the weekend** · Saturday, December 19 · ⏰ 22:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 5.2082947079514 days |
+| 🎉 Christmas | in 5.0832985441551 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
+> [Tell HN: Opus 5.5 refuses to work on any &quot;biology-adjacent&quot; code](https://news.ycombinator.com/item?id=50968353)
 >
-> 🔥 389 points
+> 🔥 407 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
