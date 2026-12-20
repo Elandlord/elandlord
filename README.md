@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good afternoon! 🎨
+# Good afternoon! 🎸
 
-🎉 **Enjoying the weekend** · Sunday, December 20 · ⏰ 13:00 CET
+🎉 **Enjoying the weekend** · Sunday, December 20 · ⏰ 17:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 4.4582935620718 days |
+| 🎉 Christmas | in 4.2916311664005 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [TypeScript&#039;s new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
+> [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
 >
-> 🔥 202 points
+> 🔥 684 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 13:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 17:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
