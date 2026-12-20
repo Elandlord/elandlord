@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good morning! ⚡
+# Good afternoon! 🎨
 
-🎉 **Enjoying the weekend** · Sunday, December 20 · ⏰ 10:00 CET
+🎉 **Enjoying the weekend** · Sunday, December 20 · ⏰ 13:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 4.5832985229051 days |
+| 🎉 Christmas | in 4.4582935620718 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
+> [TypeScript&#039;s new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
 >
-> 🔥 334 points
+> 🔥 202 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 10:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 13:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
