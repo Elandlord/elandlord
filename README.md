@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good afternoon! 🎸
+# Good evening! 🏃
 
-🎉 **Enjoying the weekend** · Sunday, December 20 · ⏰ 17:00 CET
+🎉 **Enjoying the weekend** · Sunday, December 20 · ⏰ 19:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 4.2916311664005 days |
+| 🎉 Christmas | in 4.2082976673611 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
+> [It&#039;s already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
 >
-> 🔥 684 points
+> 🔥 322 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 17:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
