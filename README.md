@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good morning! ☕
+# Good morning! ⚡
 
-😴 **Still sleeping (or should be)** · Tuesday, December 22 · ⏰ 06:00 CET
+☕ **Getting ready for work** · Tuesday, December 22 · ⏰ 08:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 2.7499598697917 days |
+| 🎉 Christmas | in 2.6666209020833 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [&quot;I can&#039;t give you that tokenizer&quot;](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+> [Claude won&#039;t finish an XSS audit on my own website without &quot;Defense Access&quot;](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 >
-> 🔥 1293 points
+> 🔥 96 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 06:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 08:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
