@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good afternoon! 🌊
+# Good evening! 💻
 
-🏠 **Done for the day** · Wednesday, December 23 · ⏰ 17:00 CET
+🏠 **Done for the day** · Wednesday, December 23 · ⏰ 19:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 Christmas | in 1.291629776088 days |
+| 🎉 Christmas | in 1.2082832218519 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)
+> [Shellvetica](https://eieio.games/shellvetica/)
 >
-> 🔥 279 points
+> 🔥 168 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 17:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
