@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good evening! 🎯
+# Good night! ✨
 
-🏠 **Done for the day** · Friday, December 25 · ⏰ 19:00 CET
+🏠 **Done for the day** · Friday, December 25 · ⏰ 22:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 New Year 2027 | in 6.2082975055093 days |
+| 🎉 New Year 2027 | in 6.0832991745833 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
+> [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
 >
-> 🔥 305 points
+> 🔥 254 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
