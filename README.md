@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good afternoon! 🎯
+# Good evening! 🔥
 
-🎉 **Enjoying the weekend** · Sunday, December 27 · ⏰ 17:00 CET
+🎉 **Enjoying the weekend** · Sunday, December 27 · ⏰ 19:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 New Year 2027 | in 4.2916301694676 days |
+| 🎉 New Year 2027 | in 4.2082991117477 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
+> [Nvidia&#039;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
 >
-> 🔥 285 points
+> 🔥 187 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 17:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
