@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good afternoon! 🚀
+# Good afternoon! ⚡
 
-🟢 **Working from Groningen** · Monday, December 28 · ⏰ 13:00 CET
+🏠 **Done for the day** · Monday, December 28 · ⏰ 17:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 New Year 2027 | in 3.4582934630903 days |
+| 🎉 New Year 2027 | in 3.2916346283333 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [I Give Up on Games](https://ivysly.com/blog/i-give-up-on-games)
+> [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)
 >
-> 🔥 82 points
+> 🔥 217 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 13:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 17:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
