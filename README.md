@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good afternoon! ✨
+# Good evening! 🛠️
 
-🏠 **Done for the day** · Wednesday, December 30 · ⏰ 17:00 CET
+🏠 **Done for the day** · Wednesday, December 30 · ⏰ 19:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 New Year 2027 | in 1.2916324970255 days |
+| 🎉 New Year 2027 | in 1.2082943630556 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
+> [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
 >
-> 🔥 716 points
+> 🔥 204 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 17:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
