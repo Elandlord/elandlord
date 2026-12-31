@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good morning! 🏃
+# Good morning! 🚀
 
-☕ **Getting ready for work** · Thursday, December 31 · ⏰ 08:00 CET
+🟢 **Working from Groningen** · Thursday, December 31 · ⏰ 10:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 New Year 2027 | in 0.66662043255787 days |
+| 🎉 New Year 2027 | in 0.58329766282407 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+> [WhatsApp&#039;s Metadata Collection Undermines End-to-End Encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)
 >
-> 🔥 483 points
+> 🔥 125 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 08:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 10:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
