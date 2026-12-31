@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good evening! 📚
+# Good night! 🎮
 
-🏠 **Done for the day** · Thursday, December 31 · ⏰ 19:00 CET
+🏠 **Done for the day** · Thursday, December 31 · ⏰ 22:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 New Year 2027 | in 0.2082909658912 days |
+| 🎉 New Year 2027 | in 0.083292501585648 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+> [Grok 5](https://spacexsi.com/news/grok-5)
 >
-> 🔥 713 points
+> 🔥 53 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
