@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good afternoon! 🎯
+# Good evening! 🔥
 
-🏠 **Done for the day** · Friday, January 1 · ⏰ 17:00 CET
+🏠 **Done for the day** · Friday, January 1 · ⏰ 19:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 King&#039;s Day | in 115.29162890909 days |
+| 🎉 King&#039;s Day | in 115.20829557648 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
+> [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
 >
-> 🔥 359 points
+> 🔥 69 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 17:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 19:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
