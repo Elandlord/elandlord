@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good night! 🎮
+# Good night! ⚡
 
-🏠 **Done for the day** · Thursday, December 31 · ⏰ 22:00 CET
+😴 **Still sleeping (or should be)** · Friday, January 1 · ⏰ 03:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -23,12 +23,25 @@ safe, an empty square opens its neighbours, and a mine ends the day for everybod
 <a href="https://wordle.ericlandheer.nl/mines/dig/7/0"><img src="https://wordle.ericlandheer.nl/badge/cell/7/0.svg" alt="row 7 column 0" width="44" height="44" align="top"></a><a href="https://wordle.ericlandheer.nl/mines/dig/7/1"><img src="https://wordle.ericlandheer.nl/badge/cell/7/1.svg" alt="row 7 column 1" width="44" height="44" align="top"></a><a href="https://wordle.ericlandheer.nl/mines/dig/7/2"><img src="https://wordle.ericlandheer.nl/badge/cell/7/2.svg" alt="row 7 column 2" width="44" height="44" align="top"></a><a href="https://wordle.ericlandheer.nl/mines/dig/7/3"><img src="https://wordle.ericlandheer.nl/badge/cell/7/3.svg" alt="row 7 column 3" width="44" height="44" align="top"></a><a href="https://wordle.ericlandheer.nl/mines/dig/7/4"><img src="https://wordle.ericlandheer.nl/badge/cell/7/4.svg" alt="row 7 column 4" width="44" height="44" align="top"></a><a href="https://wordle.ericlandheer.nl/mines/dig/7/5"><img src="https://wordle.ericlandheer.nl/badge/cell/7/5.svg" alt="row 7 column 5" width="44" height="44" align="top"></a><a href="https://wordle.ericlandheer.nl/mines/dig/7/6"><img src="https://wordle.ericlandheer.nl/badge/cell/7/6.svg" alt="row 7 column 6" width="44" height="44" align="top"></a><a href="https://wordle.ericlandheer.nl/mines/dig/7/7"><img src="https://wordle.ericlandheer.nl/badge/cell/7/7.svg" alt="row 7 column 7" width="44" height="44" align="top"></a>
 </td></tr></table>
 
-**Boom · 2 digs · 9 mines · streak 0 days**
+**Digging · 0 digs · 10 mines · streak 0 days**
 
 <sub>A dig opens a page that confirms it and shows the fresh board. The squares above catch up within a minute.</sub>
 
 <details>
 <summary>Earlier days</summary>
+
+**2026-12-31** · unfinished · 2 digs
+
+```
+⬜💣⬜⬜⬜⬜⬜⬜
+⬜💣⬜💥⬜💣⬜⬜
+💣⬜⬜⬜⬜⬜💣⬜
+⬜⬜⬜⬜⬜⬜2️⃣1️⃣
+⬜⬜⬜⬜⬜💣1️⃣⬛
+⬜⬜⬜⬜⬜2️⃣1️⃣⬛
+⬜💣⬜⬜💣1️⃣⬛⬛
+⬜⬜💣⬜⬜1️⃣⬛⬛
+```
 
 **2026-12-30** · unfinished · 3 digs
 
@@ -108,26 +121,13 @@ safe, an empty square opens its neighbours, and a mine ends the day for everybod
 ⬜⬜⬜⬜1️⃣⬛⬛⬛
 ```
 
-**2026-12-24** · unfinished · 8 digs
-
-```
-⬜💣⬜1️⃣⬜1️⃣⬛⬛
-⬜💣2️⃣⬜💣1️⃣⬛⬛
-1️⃣1️⃣1️⃣1️⃣1️⃣2️⃣2️⃣2️⃣
-⬛⬛⬛⬛⬛1️⃣💣💣
-⬛⬛⬛⬛⬛1️⃣⬜💥
-⬛⬛⬛1️⃣1️⃣1️⃣1️⃣1️⃣
-1️⃣2️⃣3️⃣3️⃣💣1️⃣⬛⬛
-⬜💣💣💣⬜1️⃣⬛⬛
-```
-
 </details>
 
 ---
 
 ## About Me
 
-Software engineer with **15 years** of experience, based in **Groningen, Netherlands** 🇳🇱
+Software engineer with **16 years** of experience, based in **Groningen, Netherlands** 🇳🇱
 
 Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a Senior Engineer.
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 New Year 2027 | in 0.083292501585648 days |
+| 🎉 King&#039;s Day | in 115.87496558999 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Grok 5](https://spacexsi.com/news/grok-5)
+> [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
 >
-> 🔥 53 points
+> 🔥 568 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 22:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 03:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
