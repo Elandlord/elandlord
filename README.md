@@ -1,7 +1,7 @@
 <!-- github-now:start -->
-# Good night! 🔥
+# Good morning! 🛠️
 
-🎉 **Enjoying the weekend** · Saturday, January 2 · ⏰ 03:00 CET
+🎉 **Enjoying the weekend** · Saturday, January 2 · ⏰ 06:00 CET
 
 ![Groningen right now](https://wordle.ericlandheer.nl/badge/scene.svg)
 
@@ -147,20 +147,21 @@ Currently building cool stuff at [Simplicate](https://www.simplicate.nl/) as a S
 | ⭐ Total stars | 10 (+0 this week) |
 | 👥 Followers | 7 (+0 this week) |
 | 📈 Top repo | [nats-php-bundle](https://github.com/Elandlord/nats-php-bundle) (4 ⭐) |
-| 🎉 King&#039;s Day | in 114.87496387998 days |
+| 🎉 King&#039;s Day | in 114.7499664086 days |
 
 ---
 
 ## Trending on Hacker News 📰
 
-> [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)
+> [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
 >
-> 🔥 273 points
+> 🔥 199 points
 
 ---
 
-<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 03:00 CET · Built with Laravel</sub>
+<sub>This README updates throughout the day (night · morning · afternoon · evening) · Last updated: 06:00 CET · Built with Laravel</sub>
 <!-- github-now:end -->
+
 
 
 
